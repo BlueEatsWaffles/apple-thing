@@ -1,0 +1,7 @@
+# Runtime
+pymobiledevice3==11.66.1
+pywebview==6.2.1
+
+# Building the .exe and icon
+pyinstaller==6.22.3
+pillow==13.0.0

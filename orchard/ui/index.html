@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orchard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="var(--accent-2)"/>
+              <stop offset="1" stop-color="var(--accent)"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#bm)"/>
+          <circle cx="16" cy="18" r="7.2" fill="none" stroke="#fff" stroke-width="2.4"/>
+          <path d="M16 10.8c0-3 1.9-4.9 4.6-5.2-.1 2.9-1.9 4.8-4.6 5.2z" fill="#fff"/>
+        </svg>
+        <span>Orchard</span>
+      </div>
+
+      <div class="side-label">Devices</div>
+      <div id="device-list" class="device-list"></div>
+
+      <nav id="nav" class="nav"></nav>
+
+      <div class="side-foot">
+        <span id="version"></span>
+        <span id="demo-badge" class="badge" hidden>Demo</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header id="topbar" class="topbar"></header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+
+  <div id="jobs" class="jobs"></div>
+  <div id="toasts" class="toasts"></div>
+  <div id="modal-root"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
